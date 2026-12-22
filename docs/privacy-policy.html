@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — LifeSorted</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1D2421;
+      background: #F7F8F6;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E2E6E0;
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { color: #2F6F62; margin-top: 0; }
+    h2 { color: #1D2421; margin-top: 28px; font-size: 1.15rem; }
+    p, li { color: #36413C; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy for LifeSorted</h1>
+    <p><strong>Effective Date:</strong> December 21, 2026</p>
+
+    <p>
+      <strong>LifeSorted</strong> is built with a strict privacy-first, offline-first philosophy.
+      Your personal and household records belong solely to you and remain on your device.
+    </p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>
+      LifeSorted does <strong>not</strong> collect, transmit, rent, or sell any personal data,
+      financial entries, contacts, analytics, or usage telemetry to developer servers or third parties.
+      The app does not require an account, login, or internet connection to operate (it does not even request <code>INTERNET</code> permission).
+    </p>
+
+    <h2>2. Local Device Storage &amp; Android Auto Backup</h2>
+    <ul>
+      <li>All entries (recurring bills, one-time expenses, daily delivery tracking, rate history, personal dues, and theme/module preferences) are stored locally in an on-device SQLite database and Android DataStore.</li>
+      <li>If you have Google's standard Android Device Backup enabled on your phone, Android may back up your app data encrypted into your own personal Google Drive account so you can restore it when switching devices. The developer has no access to these backups.</li>
+    </ul>
+
+    <h2>3. Android AppFunctions (OS-Level Gemini Integration)</h2>
+    <p>
+      On Android 16+ devices, LifeSorted exposes on-device <strong>Android AppFunctions</strong> protected by the system
+      <code>android.permission.BIND_APP_FUNCTION_SERVICE</code> permission so authorized OS-level assistants (such as the Google Gemini app on your phone)
+      can log expenses, daily items, or query your summaries at your explicit voice/text request. Arbitrary third-party apps cannot bind to this service.
+    </p>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional. Used solely to display local, on-device reminders before scheduled due dates and cycle endings. You can disable reminders at any time inside Settings.</li>
+    </ul>
+
+    <h2>5. Sharing Summaries</h2>
+    <p>
+      When you tap <em>Share Summary</em> or <em>Remind</em>, LifeSorted opens Android's native Share Sheet
+      with plain text so you choose whether and with whom to share via WhatsApp, SMS, or another app.
+      Nothing is ever sent automatically.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      LifeSorted does not knowingly collect personal information from anyone, including children under 13.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please open an issue on the project repository:
+      <a href="https://github.com/dinosaur1110/LifeSorted">github.com/dinosaur1110/LifeSorted</a>.
+    </p>
+  </div>
+</body>
+</html>

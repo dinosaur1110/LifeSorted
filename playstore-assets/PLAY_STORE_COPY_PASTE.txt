@@ -1,0 +1,131 @@
+================================================================================
+GOOGLE PLAY CONSOLE — COPY & PASTE SHEET (LifeSorted: Everyday Peace — v1.4.0)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. CREATE APP / STORE SETTINGS
+--------------------------------------------------------------------------------
+App name (26 / 30 chars):
+LifeSorted: Everyday Peace
+
+Default language:
+English (United States)  [or English (India)]
+
+App or game:
+App
+
+Free or paid:
+Free
+
+Category:
+Finance  [or Productivity]
+
+Contact email (Store listing contact details):
+<Enter your developer contact email>
+
+Privacy Policy URL (after enabling GitHub Pages on /docs):
+https://dinosaur1110.github.io/LifeSorted/privacy-policy.html
+
+
+--------------------------------------------------------------------------------
+2. MAIN STORE LISTING — SHORT DESCRIPTION (77 / 80 chars)
+--------------------------------------------------------------------------------
+Everyday peace of mind for household bills, classes, daily deliveries & dues.
+
+
+--------------------------------------------------------------------------------
+3. MAIN STORE LISTING — FULL DESCRIPTION (2,340 / 4,000 chars)
+--------------------------------------------------------------------------------
+Household life comes with dozens of moving parts — daily milk and coconut water deliveries, alternate-day tuition or skating classes, monthly utility bills, ad-hoc expenses, and money lent or borrowed between friends.
+
+LifeSorted: Everyday Peace brings everything together in one calm, clutter-free, 100% offline home on your phone — so nothing slips through the cracks and your mind stays clear.
+
+DESIGNED FOR PEACE OF MIND
+• 100% Offline & Private: No sign-up, no bank linking, no ads, and zero cloud tracking. Every record stays privately on your device.
+• Calm, Modular Interface: Keep only the tabs you actually use (Expenses, Dues, Daily & Classes) and hide the rest anytime in Settings.
+• Serene Light & Dark Themes: Soft sage-neutral Material 3 design crafted for effortless daily check-ins.
+
+EVERYTHING YOUR HOUSEHOLD NEEDS, SORTED
+
+1. Calm Expense Dashboard
+• See where your money goes across Monthly, Quarterly, Bi-Annual, or Yearly views with Paid vs Pending clarity.
+• Keeps Personal Dues ("Owed to You" & "You Owe") in a separate Outstanding Balances card so loans or splits never distort your true household spending.
+
+2. Class & Session Pack Tracker (Tuition, Skating, Music, Yoga & More)
+• Built for real-world class packs where N classes = 1 fee (e.g., 12 classes on Mon · Wed · Fri, Sunday off).
+• Clearly separates Attended classes (+1), Student Skip / Paid Leave (+1), and Instructor Off / Free Holiday (0 — automatically shifts pack completion forward), plus make-up classes on off-days.
+• Share clean, 1-tap WhatsApp attendance & fee summaries with tutors or coaches.
+
+3. Multi-Item Daily Essentials (Milk, Coconut Water, Water Jars, Tiffin & Custom)
+• Exception-based tracking: set your default daily quantity once and only tap when you skip or change a day.
+• Supports custom billing cycles (1st–31st, 8th–7th, etc.) and effective-dated rate changes that never alter past months.
+• Instant rate-split breakdowns and WhatsApp-ready monthly settlement summaries.
+
+4. Recurring Bills & One-Time Expenses
+• Track repeating household bills (Monthly, Quarterly, Bi-Annually, Yearly) alongside one-time expenses (Petrol, Repairs, Medical, Groceries).
+• Pause or Stop any recurring bill anytime without losing past payment history.
+
+5. Personal Dues ("Owed to Me" & "I Owe")
+• Track money lent or borrowed with optional follow-up reminder dates, snooze controls, and polite 1-tap WhatsApp nudges.
+
+6. Ready for Android Gemini AppFunctions & Easy Data Cleanup
+• Built with native Android AppFunctions for seamless OS-level assistant actions on supported Android devices.
+• Granular Data Cleanup lets you clear test entries, old logs, or settled items anytime while keeping active trackers intact.
+
+
+--------------------------------------------------------------------------------
+4. RELEASE NOTES (Paste into "Release notes" between <en-US> ... </en-US>)
+--------------------------------------------------------------------------------
+Initial release of LifeSorted: Everyday Peace (v1.4.0):
+• Unified Expense Dashboard (Monthly, Quarterly, Bi-Annual, Yearly) & Outstanding Balances
+• Class & Session Pack tracker (Tuition, Skating & more with Attended, Paid Skip & Free Instructor Off)
+• Multi-item Daily Essentials tracker (Milk, Coconut Water & custom items with rate history)
+• Recurring Bills (with Pause/Stop) & One-Time Expenses
+• Personal Dues (Owed to Me / I Owe) with reminders & WhatsApp sharing
+• Selective Data Cleanup & native Android AppFunctions support
+
+
+--------------------------------------------------------------------------------
+5. FILES TO UPLOAD
+--------------------------------------------------------------------------------
+• Signed App Bundle (.aab) for Play Console & Connected Console:
+  D:\Dev\LifeSorted\app\build\outputs\bundle\release\app-release.aab
+
+• 512 x 512 App Icon (PNG):
+  D:\Dev\LifeSorted\playstore-assets\app-icon-512x512.png
+
+• 1024 x 500 Feature Graphic (PNG):
+  D:\Dev\LifeSorted\playstore-assets\feature-graphic-1024x500.png
+
+• Shareable Signed Local APK (for friends/family via WhatsApp/Drive):
+  D:\Dev\LifeSorted\playstore-assets\LifeSorted-v1.4.0.apk
+
+
+--------------------------------------------------------------------------------
+6. PLAY CONSOLE "APP CONTENT" QUESTIONNAIRE ANSWERS
+--------------------------------------------------------------------------------
+• Privacy Policy: Paste https://dinosaur1110.github.io/LifeSorted/privacy-policy.html
+• App Access: "All functionality in my app is available without any access restrictions"
+• Ads: "No, my app does not contain ads"
+• Content Rating: Category "Utility, Productivity, Communication, or Other" -> Answer "No" to all
+• Target Audience: Select "18 and over" (do NOT select under-13 kids categories)
+• News App: "No"
+• Data Safety: "No" — Does your app collect or share any of the required user data types? -> NO
+• Advertising ID: "No"
+• Government Apps: "No"
+• Financial Features: Check ONLY "Budgeting and expense management" (confirm app does NOT provide loans, banking, or money transfers)
+• Health Apps: "No"
+
+
+--------------------------------------------------------------------------------
+7. GOOGLE CONNECTED CONSOLE (GEMINI ANDROID INTEGRATION)
+--------------------------------------------------------------------------------
+• Connected App Name: LifeSorted
+• Connection Type: Android MCP
+• Linked Play Package Name: com.lifesorted.app
+• Sample Gemini Voice/Text Prompts once linked:
+  - "@LifeSorted add 2500 rupees for petrol today"
+  - "@LifeSorted add Tuition class pack of 12 classes for 2000 rupees"
+  - "@LifeSorted mark Tuition off today"
+  - "@LifeSorted add 1.5 kg milk today"
+  - "@LifeSorted what is my expected expense this month?"

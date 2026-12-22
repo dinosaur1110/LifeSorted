@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">LifeSorted</string>
+    <string name="share_bill_chooser_title">Share Bill Summary</string>
+    <string name="share_due_chooser_title">Send Reminder / Note</string>
+    <string name="app_functions_display_description">Manage household expenses, recurring bills, daily deliveries (milk, coconut water, etc.), and personal dues in LifeSorted.</string>
+</resources>
